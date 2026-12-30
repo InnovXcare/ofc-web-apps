@@ -252,16 +252,6 @@
                 "dist": "../deploy/web-apps/apps/spreadsheeteditor/mobile/resources/css/app-material.css"
             }
         },
-        "htmlmin": {
-            "templates": [
-                {
-                    "expand": true,
-                    "cwd": "../apps/spreadsheeteditor/mobile/app/template/",
-                    "src": "*.template",
-                    "dest": "../apps/spreadsheeteditor/mobile/app/template/"
-                }
-            ]
-        },
         "jsonmin": {
             "files": "../deploy/web-apps/apps/spreadsheeteditor/mobile/**/*.json"
         },
