@@ -236,16 +236,6 @@
                 "dist": "../deploy/web-apps/apps/visioeditor/mobile/resources/css/app-material.css"
             }
         },
-        "htmlmin": {
-            "templates": [
-                {
-                    "expand": true,
-                    "cwd": "../apps/visioeditor/mobile/app/template/",
-                    "src": "*.template",
-                    "dest": "../apps/visioeditor/mobile/app/template/"
-                }
-            ]
-        },
         "jsonmin": {
             "files": "../deploy/web-apps/apps/visioeditor/mobile/**/*.json"
         },

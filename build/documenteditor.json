@@ -253,16 +253,6 @@
                 "dist": "../deploy/web-apps/apps/documenteditor/mobile/resources/css/app-material.css"
             }
         },
-        "htmlmin": {
-            "templates": [
-                {
-                    "expand": true,
-                    "cwd": "../apps/documenteditor/mobile/app/template/",
-                    "src": "*.template",
-                    "dest": "../apps/documenteditor/mobile/app/template/"
-                }
-            ]
-        },
         "jsonmin": {
             "files": "../deploy/web-apps/apps/documenteditor/mobile/**/*.json"
         },

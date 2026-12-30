@@ -141,7 +141,6 @@ module.exports = function(grunt) {
     grunt.loadNpmTasks('grunt-contrib-concat');
     grunt.loadNpmTasks('grunt-contrib-imagemin');
     grunt.loadNpmTasks('grunt-contrib-cssmin');
-    grunt.loadNpmTasks('grunt-contrib-htmlmin');
     grunt.loadNpmTasks('grunt-json-minify');
     grunt.loadNpmTasks('grunt-text-replace');
     // grunt.loadNpmTasks('grunt-mocha');
@@ -594,16 +593,6 @@ module.exports = function(grunt) {
                 }
             },
 
-            htmlmin: {
-                dist: {
-                    options: {
-                        removeComments: true,
-                        collapseWhitespace: true
-                    },
-                    files: packageFile['mobile']['htmlmin']['templates']
-                }
-            },
-
             'json-minify': {
                 build: {
                     files: packageFile['mobile']['jsonmin']['files']
@@ -827,7 +816,7 @@ module.exports = function(grunt) {
                                                             'replace:writeVersion', 'replace:prepareHelp', 'clean:postbuild']);
 
     grunt.registerTask('deploy-app-mobile',             ['mobile-app-init', 'clean:deploy', /*'cssmin',*/ /*'copy:template-backup',*/
-                                                            'htmlmin', /*'requirejs',*/ 'exec:webpack_install', 'exec:webpack_app_build', /*'copy:template-restore',*/
+                                                            /*'requirejs',*/ 'exec:webpack_install', 'exec:webpack_app_build', /*'copy:template-restore',*/
                                                             /*'clean:template-backup',*/ 'copy:localization', 'copy:index-page',
                                                             'copy:images-app', 'copy:webpack-dist', 'concat', 'json-minify'/*,*/
                                                             /*'replace:writeVersion', 'replace:fixResourceUrl'*/]);

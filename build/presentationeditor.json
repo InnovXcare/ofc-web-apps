@@ -251,16 +251,6 @@
                 "dist": "../deploy/web-apps/apps/presentationeditor/mobile/resources/css/app-material.css"
             }
         },
-        "htmlmin": {
-            "templates": [
-                {
-                    "expand": true,
-                    "cwd": "../apps/presentationeditor/mobile/app/template/",
-                    "src": "*.template",
-                    "dest": "../apps/presentationeditor/mobile/app/template/"
-                }
-            ]
-        },
         "jsonmin": {
             "files": "../deploy/web-apps/apps/presentationeditor/mobile/**/*.json"
         },
